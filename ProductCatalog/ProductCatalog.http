@@ -1,0 +1,62 @@
+@baseUrl = http://localhost:5148
+
+### List all products
+GET {{baseUrl}}/api/products
+Accept: application/json
+
+### List products filtered by category
+GET {{baseUrl}}/api/products?category=Electronics
+Accept: application/json
+
+### Get product by ID
+GET {{baseUrl}}/api/products/1
+Accept: application/json
+
+### Get non-existent product (expect 404)
+GET {{baseUrl}}/api/products/999
+Accept: application/json
+
+### Create a product
+POST {{baseUrl}}/api/products
+Content-Type: application/json
+
+{
+  "name": "Wireless Mouse",
+  "description": "Ergonomic wireless mouse with USB-C receiver",
+  "price": 29.99,
+  "category": "Electronics",
+  "imageUrl": "https://example.com/images/wireless-mouse.jpg",
+  "stock": 150
+}
+
+### Create another product
+POST {{baseUrl}}/api/products
+Content-Type: application/json
+
+{
+  "name": "Clean Code",
+  "description": "A handbook of agile software craftsmanship by Robert C. Martin",
+  "price": 34.99,
+  "category": "Books",
+  "imageUrl": "https://example.com/images/clean-code.jpg",
+  "stock": 75
+}
+
+### Update a product
+PUT {{baseUrl}}/api/products/1
+Content-Type: application/json
+
+{
+  "name": "Wireless Mouse Pro",
+  "description": "Premium ergonomic wireless mouse with USB-C receiver and silent clicks",
+  "price": 39.99,
+  "category": "Electronics",
+  "imageUrl": "https://example.com/images/wireless-mouse-pro.jpg",
+  "stock": 120
+}
+
+### Delete a product
+DELETE {{baseUrl}}/api/products/1
+
+### Delete non-existent product (expect 404)
+DELETE {{baseUrl}}/api/products/999
