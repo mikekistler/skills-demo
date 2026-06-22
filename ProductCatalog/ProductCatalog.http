@@ -1,5 +1,8 @@
 @baseUrl = http://localhost:5148
 
+GET {{baseUrl}}/openapi/v1.json
+Accept: application/json
+
 ### List all products
 GET {{baseUrl}}/api/products
 Accept: application/json
