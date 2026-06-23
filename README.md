@@ -1,5 +1,18 @@
 # skills-demo
+
 Demo of .NET skills
+
+## Prompt
+
+Create an ASP.NET Core Web API (.NET 10) project for the product catalog of an online retailer.
+Each product has a name, description, price, category (an enum: Electronics, Clothing,
+Food, Books), an image, and available stock.
+
+The API should support create, list, read, update, and delete of products.
+The list method should support a filter on product category.
+
+Use an in-memory service behind an interface for data storage.
+Add OpenAPI documentation with rich metadata on each endpoint.
 
 ## Branch Comparison: `no-skill` vs `with-skill`
 
